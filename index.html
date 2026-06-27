@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Radar de Perfis</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app">
+
+    <!-- Header -->
+    <header class="header">
+      <div class="header-icon">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/>
+        </svg>
+      </div>
+      <span class="header-title">Radar de Perfis</span>
+      <span class="header-subtitle">análise // status // time</span>
+    </header>
+
+    <!-- Main -->
+    <div class="main">
+
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="sidebar-label">// pessoas</div>
+        <div id="person-list"></div>
+      </aside>
+
+      <!-- Content -->
+      <main class="content">
+
+        <!-- Empty state -->
+        <div class="empty-state" id="empty-state">
+          <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+            <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/>
+            <line x1="12" y1="2" x2="12" y2="22"/>
+            <line x1="2" y1="8.5" x2="22" y2="8.5"/>
+            <line x1="2" y1="15.5" x2="22" y2="15.5"/>
+          </svg>
+          <p>Selecione uma pessoa para ver o perfil</p>
+        </div>
+
+        <!-- Profile panel -->
+        <div class="profile-panel" id="profile-panel">
+
+          <!-- Header -->
+          <div class="profile-header">
+            <div class="profile-avatar avatar" id="profile-avatar"></div>
+            <div>
+              <div class="profile-name" id="profile-name"></div>
+              <div class="profile-role" id="profile-role"></div>
+            </div>
+          </div>
+
+          <!-- Radar chart -->
+          <div class="chart-container">
+            <div class="chart-title">// gráfico octogonal · 8 eixos de competência</div>
+            <canvas id="radar-canvas"></canvas>
+          </div>
+
+          <!-- Stats grid -->
+          <div class="stats-grid" id="stats-grid"></div>
+
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
